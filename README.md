@@ -2,7 +2,7 @@
 
 ### About Me
 
-I am **Balaji S**, a Senior Test Automation Engineer with over **7 years of experience** in software testing and quality assurance.  
+I am **Balaji S**, a Senior Test Automation Engineer with over **7+ years of experience** in software testing and quality assurance.  
 I specialize in building **scalable UI and API automation frameworks**, improving test reliability, and integrating automation into CI/CD pipelines.
 
 I actively practice **Data Structures and Algorithms** through LeetCode to strengthen problem-solving and algorithmic thinking.  
