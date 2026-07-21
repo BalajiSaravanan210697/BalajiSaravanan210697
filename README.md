@@ -5,7 +5,7 @@
 I am **Balaji S**, a Senior Test Automation Engineer with over **8+ years of experience** in software testing and quality assurance.  
 I specialize in building **scalable UI and API automation frameworks**, improving test reliability, and integrating automation into CI/CD pipelines.
 
-I actively practice **Data Structures and Algorithms** through LeetCode to strengthen problem-solving and algorithmic thinking.  
+I actively practice **Data Structures and Algorithms** to strengthen problem-solving and algorithmic thinking.  
 Currently, I am exploring the application of **AI and Generative AI** to enhance test automation, reporting, and failure analysis.
 
 ---
@@ -40,7 +40,7 @@ Currently, I am exploring the application of **AI and Generative AI** to enhance
 
 **Problem Solving**
 - Data Structures and Algorithms  
-- LeetCode problem solving (arrays, strings, recursion, sliding window, two pointers)
+- problem solving (arrays, strings, recursion, sliding window, two pointers)
 
 ---
 
